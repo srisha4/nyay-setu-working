@@ -332,9 +332,6 @@ a:hover { color: var(--color-primary); }
   border-color: var(--color-primary);
   transform: rotate(15deg);
 }
-.theme-toggle svg {
-  transform: translateY(1px);
-}
 
 /* ===== Modern Themed Scrollbar (Improved) ===== */
 
